@@ -1,0 +1,4 @@
+{
+  "question": "What is the average price?",
+  "csv_text": "item,price\nbook,12\npen,3\nbag,"
+}
